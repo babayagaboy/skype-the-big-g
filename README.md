@@ -1,2 +1,3 @@
 # skype-the-big-g
 a launcher that with no external help needed, the client should be able to host and use the app seamlessly, for calls, messages, game servers and more...
+Mykyta Ivanov has come to save this project
